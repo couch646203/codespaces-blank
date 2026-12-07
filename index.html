@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Vice - 3D Open World Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="Neon Vice game canvas"></canvas>
+
+    <div id="hud">
+      <div class="hud-left">
+        <div id="district">HARBOR DISTRICT</div>
+        <div id="objective">Find the cyan mission marker</div>
+      </div>
+      <div class="hud-right">
+        <div id="money">$12,450</div>
+        <div id="wanted" aria-label="Wanted level"></div>
+      </div>
+    </div>
+
+    <div id="minimap-wrap">
+      <canvas id="minimap"></canvas>
+    </div>
+
+    <div id="vehicle-panel">
+      <span id="vehicle-status">ON FOOT</span>
+      <div id="speed-wrap"><span id="speed">0</span><small> KM/H</small></div>
+    </div>
+
+    <div id="start-screen">
+      <div class="title-card">
+        <p class="eyebrow">NIGHTHAVEN STORIES</p>
+        <h1>NEON <span>VICE</span></h1>
+        <p class="subtitle">An original open-world action prototype</p>
+        <button id="start-button">ENTER NIGHTHAVEN</button>
+        <div class="controls">
+          <span><b>WASD</b> Move / Drive</span>
+          <span><b>SHIFT</b> Sprint / Boost</span>
+          <span><b>E</b> Enter / Exit vehicle</span>
+          <span><b>K</b> Interact</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" role="status"></div>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
